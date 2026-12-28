@@ -1,0 +1,25 @@
+# Build & render scratch artifacts
+cache/*
+!cache/sony_hlg2_lut_before_after.jpg
+!cache/verify_c0081_bt709.jpg
+
+# Heavy video exports & source footage (>100 MB)
+output/*.mp4
+output/*.MP4
+color_source/*.mp4
+color_source/*.MP4
+
+# Third-party cloned skill repos (nested .git directories)
+aesthetic-predictor/
+auto-editor/
+DeepFilterNet/
+Image-Adaptive-3DLUT/
+OpenTimelineIO/
+PySceneDetect/
+
+# Python caches
+**/__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
